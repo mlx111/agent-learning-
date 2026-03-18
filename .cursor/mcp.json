@@ -1,0 +1,41 @@
+{
+    "mcpServers": {
+      "amap-maps": {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@amap/amap-maps-mcp-server"
+        ],
+        "env": {
+          "AMAP_MAPS_API_KEY": "75d30fb8c38d6c8802cf6652b2a127ed"
+        }
+      },
+      "fs": {
+"command": "cmd",
+"args": [
+"/c",
+"npx",
+"-y",
+"@smithery/cli@latest",
+"run",
+"@bunasQ/fs",
+"--key",
+"8ce02901-a503-4520-8ebc-a2a362e93993"
+]
+}, "mysql": {
+    "command": "npx",
+    "args": [
+      "-y",
+      "@fhuang/mcp-mysql-server"
+    ],
+    "env": {
+      "MYSQL_HOST": "localhost",
+      "MYSQL_USER": "root",
+      "MYSQL_PORT": "3306",
+      "MYSQL_PASSWORD": "123456",
+      "MYSQL_DATABASE": "beijing_trip"
+    }
+  }
+      
+    }
+  }

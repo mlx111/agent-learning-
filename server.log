@@ -1,0 +1,2 @@
+{"level":30,"time":1773833897835,"pid":11840,"hostname":"马兰萱的电脑","msg":"config>{\"host\":\"localhost\",\"user\":\"root\",\"password\":\"******\",\"database\":\"beijing_trip\",\"port\":3306}"}
+{"level":30,"time":1773833897836,"pid":11840,"hostname":"马兰萱的电脑","msg":"MySQL MCP server running on stdio"}

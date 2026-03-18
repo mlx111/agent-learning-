@@ -1,0 +1,26 @@
+﻿project:
+  name: paper_writer_agent
+  storage_root: runtime
+
+ingest:
+  allowed_extensions: ["txt", "pdf"]
+  chunk_size: 900
+  chunk_overlap: 150
+
+retrieval:
+  backend: chroma
+  top_k: 5
+
+writer:
+  min_evidence_per_paragraph: 1
+  max_evidence_per_paragraph: 3
+  default_paragraphs_per_section: 2
+
+citation:
+  style: IEEE
+
+llm:
+  provider: tongyi
+  enabled: true
+  model_name: qwen-plus
+  temperature: 0.2

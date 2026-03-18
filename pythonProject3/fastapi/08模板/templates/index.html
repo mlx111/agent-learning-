@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<p>名字:{{user|upper}}</p><!-- 大写过滤去-->
+<p>年龄:{{age}}</p>
+<ul>
+
+    <li> {{persons.0}}</li>
+     <li> {{persons.1}}</li>
+     <li> {{persons.2}}</li>
+     <li> {{persons.3}}</li>
+</ul>
+
+<p>影视区</p>
+{% if age>18 %}
+<ul>
+
+    <li> 日韩</li>
+    <li> 欧美</li>
+</ul>
+
+{% else %}
+<ul>
+
+    <li> 超时空要塞</li>
+    <li> 高达</li>
+</ul>
+
+{% endif %}
+
+<ul>
+ {% for person in persons %}
+    <li> {{person}}</li>
+ {% endfor %}
+</ul>
+
+
+</body>
+</html>

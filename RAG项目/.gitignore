@@ -1,0 +1,15 @@
+# Environment and secrets
+.env
+RAG项目/test.py
+
+# Generated artifacts
+RAG项目/chroma_db/
+RAG项目/chat_history/
+RAG项目/__pycache__/
+**/__pycache__/
+*.pyc
+
+# Local IDE files
+.idea/
+.vscode/
+.cursor/
